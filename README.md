@@ -24,6 +24,7 @@ Library Skills is a curated collection of library documentation packaged as Clau
   - `timbre` - Pure Clojure/Script logging library
   - `clay` - Data visualization and literate programming
   - `clj-async-profiler` - Sampling profiler with flamegraphs
+  - `clj-java-decompiler` - Decompile Clojure forms to Java or bytecode
 
 - **emacs-libraries** - Emacs Lisp library skills
   - `ert` - Emacs Lisp Regression Testing
@@ -210,6 +211,21 @@ Use the clojure-libraries:clj-async-profiler skill
 - Wall-clock latency and lock contention analysis
 - Before/after comparison with diffgraphs
 - Profiling running servers and external JVMs
+
+#### clj-java-decompiler
+REPL-integrated decompiler showing the Java source or JVM bytecode that Clojure forms compile to.
+
+**Invoke with:**
+```
+Use the clojure-libraries:clj-java-decompiler skill
+```
+
+**Use for:**
+- Finding reflection and boxed math
+- Verifying primitive loops and type hints
+- Comparing direct linking vs Var calls
+- Understanding reify, deftype and proxy codegen
+- Inspecting JVM bytecode
 
 ### emacs-libraries
 
