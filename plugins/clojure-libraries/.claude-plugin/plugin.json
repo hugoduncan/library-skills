@@ -6,6 +6,6 @@
     "name": "Hugo Duncan",
     "email": "hugo@hugoduncan.org"
   },
-  "keywords": ["clojure", "babashka", "filesystem", "babashka-fs", "babashka-cli", "cli", "command-line", "linting", "clj-kondo", "code-quality", "hooks"],
+  "keywords": ["clojure", "babashka", "filesystem", "babashka-fs", "babashka-cli", "cli", "command-line", "linting", "clj-kondo", "code-quality", "hooks", "profiling", "clj-async-profiler", "flamegraph"],
   "license": "EPL-2.0"
 }

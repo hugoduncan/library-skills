@@ -23,6 +23,7 @@ Library Skills is a curated collection of library documentation packaged as Clau
   - `selmer` - Django-inspired HTML templating
   - `timbre` - Pure Clojure/Script logging library
   - `clay` - Data visualization and literate programming
+  - `clj-async-profiler` - Sampling profiler with flamegraphs
 
 - **emacs-libraries** - Emacs Lisp library skills
   - `ert` - Emacs Lisp Regression Testing
@@ -194,6 +195,21 @@ Use the clojure-libraries:clay skill
 - Documentation generation
 - Quarto publishing integration
 - Scientific reports and slideshows
+
+#### clj-async-profiler
+Low-overhead sampling profiler for Clojure/JVM, built on async-profiler. Produces interactive flamegraphs.
+
+**Invoke with:**
+```
+Use the clojure-libraries:clj-async-profiler skill
+```
+
+**Use for:**
+- Finding CPU hot spots
+- Allocation and GC pressure analysis
+- Wall-clock latency and lock contention analysis
+- Before/after comparison with diffgraphs
+- Profiling running servers and external JVMs
 
 ### emacs-libraries
 

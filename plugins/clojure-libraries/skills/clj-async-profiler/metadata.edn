@@ -1,0 +1,53 @@
+{:skill {:name "clj-async-profiler"
+         :version "1.0.0"
+         :description "Low-overhead sampling profiler for Clojure/JVM, built on async-profiler, producing interactive flamegraphs"}
+
+ :library {:name "com.clojure-goes-fast/clj-async-profiler"
+           :version "1.9.0"
+           :url "https://github.com/clojure-goes-fast/clj-async-profiler"
+           :license "EPL-1.0"}
+
+ :tags ["profiling" "performance" "flamegraph" "sampling" "jvm" "async-profiler"
+        "cpu" "allocation" "optimization"]
+
+ :use-cases ["Finding CPU hot spots"
+             "Allocation and GC pressure analysis"
+             "Wall-clock latency and blocking analysis"
+             "Lock contention analysis"
+             "Before/after optimization comparison"
+             "Profiling running servers and external JVMs"
+             "JVM startup profiling"]
+
+ :features ["profile macro and profile-for"
+            "Manual start/stop"
+            "CPU, alloc, wall, lock and hardware events"
+            "Interactive HTML flamegraphs"
+            "Diffgraphs"
+            "Flamegraph transforms and denoising"
+            "Web UI for results"
+            "Attach to external PIDs"
+            "Startup profiling via -agentpath"
+            "Upload to flamebin.dev"]
+
+ :files {:skill "SKILL.md"
+         :readme "README.md"
+         :examples "examples.clj"}
+
+ :learning-path [{:level "beginner"
+                  :topics ["setup and JVM options" "profile macro" "reading flamegraphs"]}
+                 {:level "intermediate"
+                  :topics ["event types" "start/stop" "diffgraphs" "serve-ui"]}
+                 {:level "advanced"
+                  :topics ["transforms and config" "external PIDs" "startup profiling"
+                           "production profiling" "custom agent path"]}]
+
+ :platform {:babashka false
+            :jvm true
+            :clojurescript false
+            :os ["linux-x64" "linux-aarch64" "macos"]}
+
+ :api-coverage {:complete ["profile" "profile-for" "start" "stop" "status"
+                           "list-event-types" "generate-flamegraph" "generate-diffgraph"
+                           "serve-ui" "clear-results" "set-default-profiling-options"
+                           "print-jvm-opt-for-startup-profiling" "async-profiler-agent-path"
+                           "flamebin/upload-flamegraph" "flamebin/upload-diffgraph"]}}
