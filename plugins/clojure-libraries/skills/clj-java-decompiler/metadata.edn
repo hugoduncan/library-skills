@@ -1,0 +1,48 @@
+{:skill {:name "clj-java-decompiler"
+         :version "1.0.0"
+         :description "REPL-integrated decompiler showing the Java source or JVM bytecode that Clojure forms compile to"}
+
+ :library {:name "com.clojure-goes-fast/clj-java-decompiler"
+           :version "0.3.7"
+           :url "https://github.com/clojure-goes-fast/clj-java-decompiler"
+           :license "EPL-1.0"}
+
+ :tags ["decompiler" "bytecode" "disassembler" "jvm" "procyon" "performance"
+        "reflection" "boxing" "direct-linking" "interop" "compiler"]
+
+ :use-cases ["Finding reflection in compiled code"
+             "Detecting boxed vs primitive math"
+             "Verifying loops compile to primitive locals"
+             "Comparing direct linking vs Var calls"
+             "Understanding reify, deftype, proxy and gen-class codegen"
+             "Learning how the Clojure compiler works"
+             "Inspecting JVM bytecode of a form"]
+
+ :features ["decompile macro (Java source via Procyon)"
+            "disassemble macro (javap-style bytecode)"
+            "decompile-form for quoted/generated forms"
+            "Respects *compiler-options* (direct linking, locals clearing, elide-meta)"
+            "Locals clearing disabled by default for readability"
+            "Output post-processing (var names for const__ fields)"
+            "Line numbers embedded in anonymous fn class names"
+            "Emacs integration via clj-decompiler.el"]
+
+ :files {:skill "SKILL.md"
+         :readme "README.md"
+         :examples "examples.clj"}
+
+ :learning-path [{:level "beginner"
+                  :topics ["setup" "decompile" "disassemble" "reading the output"]}
+                 {:level "intermediate"
+                  :topics ["spotting reflection" "boxed vs primitive math" "primitive loops"
+                           "direct linking" "capturing output"]}
+                 {:level "advanced"
+                  :topics ["decompile-form" "compiler options" "locals clearing"
+                           "post-processing" "interop codegen" "decompiling library fns"]}]
+
+ :platform {:babashka false
+            :jvm true
+            :clojurescript false}
+
+ :api-coverage {:complete ["decompile" "disassemble" "decompile-form"
+                           "postprocessing-enabled" "*compiler-options*"]}}
